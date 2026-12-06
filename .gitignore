@@ -1,0 +1,12 @@
+.env
+.venv/
+.models/
+.cache/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+outputs/
+tracker.xlsx
+tracker.xlsx.tmp
+.checkpoints.sqlite*
+profile/profile.json

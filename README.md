@@ -129,4 +129,3 @@ A hosted LaTeX API receives your resume text. Use the sample profile while testi
 
 Implemented: profile, JD analysis, hybrid retrieval, draft, verifier, render, compile with repair, approval, tracker, checkpoints, tracing, offline tests.
 Next: eval harness over 10 real JDs (schema-valid rate, fabrication rate, cost), model comparison, demo GIF, `v1.0.0` tag.
-# resume-agent

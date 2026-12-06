@@ -1,0 +1,146 @@
+{
+  "basics": {
+    "name": "Vishal Aditya Kirtaniya",
+    "email": "vishalkirtaniyaofficial@gmail.com",
+    "phone": "+91-88390-54275",
+    "location": "Mumbai, India",
+    "links": [
+      { "label": "GitHub", "url": "https://github.com/vishalkirtaniya" },
+      { "label": "LinkedIn", "url": "https://linkedin.com/in/vishalkirtaniya" },
+      { "label": "Portfolio", "url": "https://vishalkirtaniya.in" }
+    ]
+  },
+  "summary": "AI engineer and backend developer who builds LLM-powered agents, reliable APIs and real-time data pipelines in Python. Experienced in shipping FastAPI services, ETL workflows and prediction systems to production. Currently building an AI agent that conducts interviews tailored to a candidate's skills and experience.",
+  "skills": {
+    "Languages": ["Python", "SQL", "JavaScript"],
+    "Backend": [
+      "FastAPI",
+      "Flask",
+      "Node.js",
+      "REST APIs",
+      "PostgreSQL",
+      "MySQL",
+      "MongoDB",
+      "SQLite"
+    ],
+    "AI/ML": [
+      "AI Agents",
+      "LLM APIs",
+      "Prompt Engineering",
+      "Deep Learning",
+      "Pandas",
+      "NumPy"
+    ],
+    "Tools": ["Git", "Docker", "Postman", "Linux", "ETL Pipelines"]
+  },
+  "experience": [
+    {
+      "id": "exp1",
+      "company": "Totality Corp",
+      "role": "Software Engineer 1",
+      "location": "Remote",
+      "start": "Oct 2024",
+      "end": "Feb 2026",
+      "bullets": [
+        {
+          "id": "exp1-b1",
+          "text": "Optimized data APIs for an AI-powered golf assistant, improving prediction accuracy by 30%.",
+          "tags": ["ai", "api", "python", "prediction"]
+        },
+        {
+          "id": "exp1-b2",
+          "text": "Built custom ETL pipelines with live market data ingestion and data-driven signal generation, delivering 20% returns.",
+          "tags": ["etl", "python", "data", "pipelines"]
+        },
+        {
+          "id": "exp1-b3",
+          "text": "Integrated Dhan APIs with real-time ingestion pipelines, maintaining 100% uptime during trading hours.",
+          "tags": ["api", "real-time", "reliability", "integration"]
+        }
+      ]
+    },
+    {
+      "id": "exp2",
+      "company": "ShadowFox",
+      "role": "Frontend Developer Intern",
+      "location": "Remote",
+      "start": "Aug 2024",
+      "end": "Sep 2024",
+      "bullets": [
+        {
+          "id": "exp2-b1",
+          "text": "Implemented and validated 10+ REST APIs using Postman with 100% endpoint coverage.",
+          "tags": ["rest", "api", "postman", "testing"]
+        },
+        {
+          "id": "exp2-b2",
+          "text": "Wrote structured test cases that surfaced 5+ bugs in existing code before production.",
+          "tags": ["testing", "quality"]
+        },
+        {
+          "id": "exp2-b3",
+          "text": "Collaborated with 4 backend engineers to integrate data endpoints into UI components.",
+          "tags": ["collaboration", "api", "integration"]
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj1",
+      "name": "AI Interview Agent (in progress)",
+      "link": "https://github.com/vishalkirtaniya/REPLACE-WITH-REPO",
+      "bullets": [
+        {
+          "id": "proj1-b1",
+          "text": "Building an AI agent that conducts interviews tailored to a candidate's skills and experience.",
+          "tags": ["ai", "agent", "llm"]
+        },
+        {
+          "id": "proj1-b2",
+          "text": "Generating role-specific interview questions from the candidate's skills and experience using LLM APIs.",
+          "tags": ["llm", "prompt engineering", "nlp"]
+        },
+        {
+          "id": "proj1-b3",
+          "text": "Developing the backend as Python and FastAPI services that manage interview sessions and candidate data.",
+          "tags": ["fastapi", "python", "backend"]
+        }
+      ]
+    },
+    {
+      "id": "proj2",
+      "name": "Technical Analysis System (Trading Signals)",
+      "link": "https://github.com/vishalkirtaniya/REPLACE-WITH-REPO",
+      "bullets": [
+        {
+          "id": "proj2-b1",
+          "text": "Built FastAPI services to ingest live market data, with ETL workflows for backtesting using MACD, RSI and custom indicators.",
+          "tags": ["fastapi", "etl", "backtesting"]
+        },
+        {
+          "id": "proj2-b2",
+          "text": "Designed a plugin-style strategy architecture so new strategies can be added without breaking existing ones.",
+          "tags": ["architecture", "system design", "python"]
+        },
+        {
+          "id": "proj2-b3",
+          "text": "Analyzed 100+ stocks and generated signals with backtested metrics: win rate, drawdown and IRR.",
+          "tags": ["analysis", "metrics", "data"]
+        },
+        {
+          "id": "proj2-b4",
+          "text": "Automated live data extraction with a Python cron job, feeding the pipeline with zero manual intervention.",
+          "tags": ["automation", "python", "pipelines"]
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "Lovely Professional University",
+      "degree": "Bachelor of Computer Applications, Computer Science",
+      "year": ""
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+Acme Corp is hiring a Backend Engineer (Junior to Mid level).
+You will build and scale REST APIs in Python and FastAPI, work with PostgreSQL and Redis,
+and ship services with Docker and CI/CD. Experience with LLM APIs or RAG is a plus.
+Must have: Python, FastAPI, PostgreSQL, REST APIs. Nice to have: Docker, Redis, RAG.

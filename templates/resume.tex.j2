@@ -1,0 +1,60 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=0.6in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\leftmargini}{1.2em}
+\newcommand{\sect}[1]{\vspace{7pt}{\large\bfseries #1}\par\vspace{-4pt}\noindent\rule{\linewidth}{0.4pt}\par\vspace{2pt}}
+\newenvironment{tight}{\begin{itemize}\setlength{\itemsep}{1pt}\setlength{\parsep}{0pt}\setlength{\topsep}{2pt}}{\end{itemize}}
+\begin{document}
+
+\begin{center}
+{\LARGE \textbf{<< basics.name|tex >>}}\\[3pt]
+<< [basics.email, basics.phone, basics.location]|select|map("tex")|join(" \\textbar{} ") >>
+<% if basics.links %>\\
+<% for l in basics.links %>\href{<< l.url >>}{<< l.label|tex >>}<% if not loop.last %> \textbar{} <% endif %><% endfor %>
+
+<% endif %>
+\end{center}
+
+<% if summary %>
+\sect{Summary}
+<< summary|tex >>
+<% endif %>
+
+\sect{Skills}
+<% for group, items in skills.items() %>
+\textbf{<< group|tex >>:} << items|map("tex")|join(", ") >>\\
+<% endfor %>
+
+\sect{Experience}
+<% for job in experience %>
+\textbf{<< job.role|tex >>}, << job.company|tex >> \hfill << job.start|tex >> -- << job.end|tex >>
+\begin{tight}
+<% for b in job.bullets %>
+  \item << b|tex >>
+<% endfor %>
+\end{tight}
+<% endfor %>
+
+<% if projects %>
+\sect{Projects}
+<% for p in projects %>
+\textbf{<< p.name|tex >>}
+\begin{tight}
+<% for b in p.bullets %>
+  \item << b|tex >>
+<% endfor %>
+\end{tight}
+<% endfor %>
+<% endif %>
+
+\sect{Education}
+<% for e in education %>
+\textbf{<< e.school|tex >>} \hfill << e.year|tex >>\\
+<< e.degree|tex >>\\
+<% endfor %>
+
+\end{document}

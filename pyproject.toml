@@ -1,0 +1,32 @@
+[project]
+name = "resume-agent"
+version = "0.1.0"
+description = "Agentic pipeline that tailors a LaTeX resume to a job description"
+requires-python = ">=3.10"
+dependencies = [
+  "httpx",
+  "python-dotenv",
+  "pydantic>=2",
+  "jinja2",
+  "openpyxl",
+  "numpy",
+  "fastembed",
+  "pypdf",
+  "langgraph",
+  "langgraph-checkpoint-sqlite",
+  "langfuse",
+]
+
+[dependency-groups]
+dev = ["pytest", "ruff"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F"]
+ignore = ["E501", "E402"]

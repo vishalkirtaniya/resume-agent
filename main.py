@@ -15,6 +15,7 @@ load_dotenv()
 
 from langgraph.types import Command
 
+from agent import log as runlog
 from agent import llm
 from agent.graph import build_graph, sqlite_checkpointer
 from agent.tools import ROOT, assemble_resume, compile_pdf, load_profile, outputs_dir, render_tex
@@ -80,6 +81,8 @@ def cmd_run(a) -> int:
     jd_text = sys.stdin.read() if a.jd == "-" else Path(a.jd).read_text(encoding="utf-8")
     thread = a.thread or f"run-{time.strftime('%Y%m%d-%H%M%S')}"
     print(f"Thread id: {thread}   (resume with: uv run python main.py resume --thread {thread})")
+    print(f"Log file: {runlog.setup(thread, verbose=a.verbose)}")
+runlog.log.info("run started: company=%s | JD %d characters | auto-approve=%s", a.company or "(from JD)", len(jd_text), a.auto_approve)
     llm.reset_usage()
     graph = build_graph(sqlite_checkpointer(str(ROOT / ".checkpoints.sqlite")))
     init = {"jd_text": jd_text, "company": a.company or "", "jd_link": a.link or "", "auto_approve": a.auto_approve}
@@ -102,6 +105,8 @@ def main() -> int:
     r.add_argument("--link", default="")
     r.add_argument("--thread", default="")
     r.add_argument("--auto-approve", action="store_true", help="skip the approval prompt (testing only)")
+    r.add_argument("-v", "--verbose", action="store_true", help="show full detail")
+s.add_argument("-v", "--verbose", action="store_true", help="show full detail")
     r.set_defaults(fn=cmd_run)
     s = sub.add_parser("resume", help="continue a paused or crashed run")
     s.add_argument("--thread", required=True)

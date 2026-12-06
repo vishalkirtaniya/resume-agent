@@ -10,3 +10,4 @@ tracker.xlsx
 tracker.xlsx.tmp
 .checkpoints.sqlite*
 profile/profile.json
+logs/

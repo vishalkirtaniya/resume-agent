@@ -1,4 +1,46 @@
-Acme Corp is hiring a Backend Engineer (Junior to Mid level).
-You will build and scale REST APIs in Python and FastAPI, work with PostgreSQL and Redis,
-and ship services with Docker and CI/CD. Experience with LLM APIs or RAG is a plus.
-Must have: Python, FastAPI, PostgreSQL, REST APIs. Nice to have: Docker, Redis, RAG.
+Full job description
+
+We are looking for a motivated fresher to join our team as a Junior AI Prompt Engineer. In this role, you will write, test, and refine AI prompts to generate accurate content, solve basic math problems, and streamline daily workflows.
+
+Responsibilities:
+
+    Write, test, and optimize prompts for AI tools like Google Gemini, Claude, ChatGPT, and other generative AI platforms.
+    Review AI-generated outputs for accuracy, clarity, and logical consistency.
+    Create and verify step-by-step solutions for basic school-level mathematics questions using AI.
+    Document effective prompt templates and maintain organized records of results.
+
+Requirements:
+
+    Education: Any graduate or final-year student (Freshers are welcome to apply).
+    AI Familiarity: Hands-on familiarity with Gemini, Claude, and other popular AI apps.
+    Math Skills: Basic understanding of school-level mathematics and strong logical reasoning.
+    Communication: Good written and spoken English skills.
+    Equipment: Must own a personal laptop in good working condition
+    Location: Must be currently residing in Nagpur, preferably in or near the Jaripatka area.
+
+How to Apply:
+
+Submit your updated resume through Indeed. Shortlisted candidates will be given a short practical assessment testing basic math and prompt-writing skills.
+
+Pay: ₹10,000.00 - ₹15,000.00 per month
+
+Benefits:
+
+    Food provided
+    Leave encashment
+    Paid time off
+
+Education:
+
+    Bachelor's (Preferred)
+
+Language:
+
+    English (Required)
+
+Location:
+
+    Nagpur, Maharashtra (Required)
+
+Work Location: In person
+
